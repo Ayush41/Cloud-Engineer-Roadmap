@@ -149,7 +149,7 @@ Explore the interactive visual roadmap with free resources:
 
 | AWS Beginner Course | AWS Full Course |
 | :---: | :---: |
-| [![AWS](https://img.youtube.com/vi/EerdGm-ehJQ/0.jpg)](https://www.youtube.com/watch?v=EerdGm-ehJQ) | [![AWS](https://img.youtube.com/vi/UmQnenLf_Cs/0.jpg)](https://www.youtube.com/watch?v=UmQnenLf_Cs) |
+| [![AWS](https://img.youtube.com/vi/N4sJj-SxX00/0.jpg)](https://www.youtube.com/watch?v=N4sJj-SxX00) | [![AWS](https://img.youtube.com/vi/UmQnenLf_Cs/0.jpg)](https://www.youtube.com/watch?v=UmQnenLf_Cs) |
 
 **Documentation & Reading:**
 - https://docs.aws.amazon.com/  
